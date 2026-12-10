@@ -61,7 +61,7 @@ a { color: #5b3fa8; }
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  object-fit: contain;
+  object-fit: cover;
   background: #e4e0f2;
 }
 .headline { color: #5b3fa8; font-weight: bold; margin: 4px 0 8px; }
